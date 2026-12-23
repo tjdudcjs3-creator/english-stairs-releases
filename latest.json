@@ -1,0 +1,9 @@
+{
+ "version": "0.2.0",
+ "code": 2,
+ "date": "2026-12-23",
+ "windows": "EnglishStairs_Setup_v0.2.0.exe",
+ "windows_sha256": "06addbe14b471506698c125a4aa75987c23edb06d376cb5c321ed5a6cb3922ff",
+ "android": "EnglishStairs_v0.2.0.apk",
+ "android_sha256": "0df364159d3844d025f5a1abc734d42acd0b2778c47defdeacf7da45bdbcf8a0"
+}

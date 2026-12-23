@@ -1,9 +1,9 @@
 {
- "version": "0.4.0",
- "code": 4,
+ "version": "0.5.0",
+ "code": 5,
  "date": "2026-12-23",
- "windows": "EnglishStairs_Setup_v0.4.0.exe",
- "windows_sha256": "284fe34bfa8e3bc8bbdf660e368edd7cd02b4315eb97bb522a5601f97913a590",
- "android": "EnglishStairs_v0.4.0.apk",
- "android_sha256": "f6a3d64018649c9686b715b52920276d2728d0f98e4e8931184b0b6714979607"
+ "windows": "EnglishStairs_Setup_v0.5.0.exe",
+ "windows_sha256": "9addaf88a7adb2dfded5686e13f8ad8dc85c608ddd381ccb025a6569aa84fc06",
+ "android": "EnglishStairs_v0.5.0.apk",
+ "android_sha256": "5b69beefd65ff96d260162cec895d49d1beb71d09dee711e6e2b27feca5cb505"
 }
